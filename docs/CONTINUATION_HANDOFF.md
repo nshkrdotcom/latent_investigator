@@ -31,7 +31,7 @@ this document and current code describe the receiving environment.
 
 ## Repository and dependency state
 
-Project: `/home/home/p/g/n/latent_investigator`, branch `main`.
+Project: `latent_investigator`, branch `main`.
 Remote `origin`: `n:nshkrdotcom/latent_investigator.git` (existing SSH alias).
 
 Earlier commits:
