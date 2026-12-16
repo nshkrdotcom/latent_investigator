@@ -2,13 +2,13 @@
 
 Status: **LOCAL_RUNTIME_QC_PASSED / LIVE_CHECKS_NOT_RUN**
 
-Execution took place in `/home/home/p/g/n/latent_investigator`. The v1.1 research contract was not revised. No execution-derived conceptual contradiction was found.
+Execution took place in `../latent_investigator`. The v1.1 research contract was not revised. No execution-derived conceptual contradiction was found.
 
 ## Toolchain and dependencies
 
 - `elixir --version`: Elixir 1.20.3, compiled with Erlang/OTP 29; running OTP 29, ERTS 17.0.5.
 - `mix --version`: Mix 1.20.3, compiled with Erlang/OTP 29.
-- `pwd`: `/home/home/p/g/n/latent_investigator`.
+- `pwd`: `../latent_investigator`.
 - Initial `sed -n '1,160p' mix.exs` inspection succeeded; `sed -n '1,100p' ../system_one_sdk/mix.exs` failed (missing file); `sed -n '1,100p' ../inference/mix.exs` showed `:inference_workspace`, not the package app.
 - Actual package roots were inspected with `cat ../system_one_sdk/packages/system_one_sdk/mix.exs` and `cat ../inference/apps/inference/mix.exs`: apps `:system_one_sdk` 0.6.0 and `:inference` 0.5.0.
 - System One checkout: `e757598a89e549274b979f0e77c6a4b2b6667752`; Inference checkout: `3750a03ec62a3c9da11be9caa4dc911ebbbb9801`, obtained with `git -C ../system_one_sdk rev-parse HEAD` and `git -C ../inference rev-parse HEAD`. Both checkouts reported clean via `git ... status --short`.
